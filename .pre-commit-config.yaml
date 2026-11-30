@@ -8,7 +8,7 @@ default_language_version:
 
 # Verbatim research evidence. These files are agent output and measurement
 # artifacts kept exactly as produced, so no hook may reformat, fix, or lint
-# them. They are excluded from the agentic-docs index and markdownlint for the
+# them. They are excluded from the agent-practice-docs index and markdownlint for the
 # same reason.
 exclude: '^docs/research/evidence/'
 

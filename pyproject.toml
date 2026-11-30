@@ -49,7 +49,7 @@ packages = ["pdomain_ocr_training"]
 [tool.hatch.build.targets.sdist]
 exclude = [
     "**/.docgraph/**",
-    "**/.agentic-docs/**",
+    "**/.agent-practice-docs/**",
     "**/.worktrees/**",
     "**/.venv/**",
     "**/.venv-container/**",

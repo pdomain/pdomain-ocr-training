@@ -14,7 +14,7 @@ Kind: plan
 
 **Architecture:** The shared contracts and cross-source preparation already exist. Phase two adds crop production in `pdomain-source-data`, the model in `pdomain-ocr-training`, and optional synthetic supplements in `pdomain-ocr-synth`.
 
-**Tech Stack:** Python `>=3.11,<3.14` for `pdomain-source-data` and `pdomain-ocr-training`, Python `>=3.13,<3.14` for `pdomain-ocr-synth`. Pydantic v2, PyArrow, Pillow, PyTorch, torchvision, pytest, Ruff, basedpyright, Agentic Docs.
+**Tech Stack:** Python `>=3.11,<3.14` for `pdomain-source-data` and `pdomain-ocr-training`, Python `>=3.13,<3.14` for `pdomain-ocr-synth`. Pydantic v2, PyArrow, Pillow, PyTorch, torchvision, pytest, Ruff, basedpyright, Agent Practice Docs.
 
 ---
 
@@ -39,7 +39,7 @@ supplements. Nothing in this phase changes OCR recognition or page-region behavi
 
 Python `>=3.11,<3.14` for `pdomain-source-data` and `pdomain-ocr-training`, and Python
 `>=3.13,<3.14` for `pdomain-ocr-synth`. Pydantic v2, PyArrow, Pillow, PyTorch, torchvision, pytest,
-Ruff, basedpyright, and Agentic Docs.
+Ruff, basedpyright, and Agent Practice Docs.
 
 ## Goal
 
@@ -82,7 +82,7 @@ phase two.
 - Do not implement, download fonts, train, commit, or deploy without explicit owner approval.
 - Preserve all raw source bytes and unrelated working-tree changes.
 - Keep synthetic assets out of real validation and test partitions.
-- Run each repository's own CI and Agentic Docs gate before every checkpoint.
+- Run each repository's own CI and Agent Practice Docs gate before every checkpoint.
 - Never combine cross-repository changes in one commit.
 - Every generated dataset lives outside Git behind a content-addressed manifest.
 
