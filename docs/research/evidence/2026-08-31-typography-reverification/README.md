@@ -1,4 +1,4 @@
-<!-- docgraph: ignore -->
+<!-- agentic-docs: ignore -->
 
 # Evidence for the 2026-08-31 typography corpus re-verification
 

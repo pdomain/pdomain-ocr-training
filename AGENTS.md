@@ -9,7 +9,7 @@ Kind: process
 # Agent guidance
 
 Codex and other AI coding assistants: read [`CLAUDE.md`](CLAUDE.md),
-[`CONVENTIONS.md`](CONVENTIONS.md), and [`DOCGRAPH.md`](DOCGRAPH.md) for agent
+[`CONVENTIONS.md`](CONVENTIONS.md), and [`AGENTIC-DOCS.md`](AGENTIC-DOCS.md) for agent
 guidance, workspace conventions, and documentation governance. Read
 [`CODEX.md`](CODEX.md) for Codex-specific context. This file is a static
 pointer; the authoritative content lives in those linked files.

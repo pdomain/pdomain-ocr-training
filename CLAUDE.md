@@ -88,7 +88,7 @@ just lint-check     # ruff format --check + ruff check (CI-exact, no fix)
 just format         # ruff format pdomain_ocr_training tests
 just typecheck      # basedpyright pdomain_ocr_training --level error
 just test           # uv run pytest -n auto
-just ci             # setup → pre-commit → lint-check → typecheck → test → build → docgraph
+just ci             # setup → pre-commit → lint-check → typecheck → test → build → agentic-docs
 just build          # uv build
 just clean          # rm dist .venv .pytest_cache .ruff_cache htmlcov
 

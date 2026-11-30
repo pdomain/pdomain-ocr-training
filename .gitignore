@@ -100,3 +100,5 @@ cython_debug/
 
 # local-dev mode marker (written by just local-dev, spec #362)
 .venv/.pdomain-local-mode
+/.docgraph/
+/.agentic-docs/
