@@ -4,7 +4,7 @@
 
 Raw findings and measurement artifacts behind
 `docs/research/2026-08-31-typography-corpus-reverification.md`. These are agent output and
-measurement scripts, kept verbatim as evidence. They are excluded from the docgraph index and are
+measurement scripts, kept verbatim as evidence. They are excluded from the Agentic Docs index and are
 not governed documents.
 
 ## Findings
